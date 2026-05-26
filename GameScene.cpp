@@ -36,13 +36,6 @@ void GameScene::Initialize() {
 
 	CreateEnemy();
 
-	////ゲージ
-	//gauge_ = new Gauge();
-	//gauge_->Initialize();
-
-	////数値
-	//number_ = new Number();
-	//number_->Initialize();
 }
 
 // メンバー変数に追加
